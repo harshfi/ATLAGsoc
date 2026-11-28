@@ -1015,3 +1015,7 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+.over:hover {
+  transform: scale(1.5);
+}
