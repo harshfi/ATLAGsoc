@@ -59,7 +59,7 @@ window.SEED_POSTS = [
   {
     id: "post-1",
     featured: true,
-    title: "The Quiet Architecture of Fast Software",
+    title: "Welcome to Alta school of technology",
     excerpt:
       "Why the tools we love most rarely feel clever—they feel inevitable, calm, and respectful of human attention.",
     category: "Engineering",
